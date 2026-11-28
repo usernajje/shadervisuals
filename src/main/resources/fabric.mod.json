@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "shockwave",
+  "version": "1.0.0",
+  "name": "Shader Visuals",
+  "description": "Jump shockwaves, sparkles, wings, halo and a grey screen wash. Client-side visuals only.",
+  "icon": "assets/shockwave/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.shockwave.ShockwaveClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
